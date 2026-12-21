@@ -16,8 +16,9 @@ jobs:
       - name: Sign shortcut
         run: |
           mkdir -p out
+          cp shortcuts/FreeAI-Weekly.xml out/unsigned.shortcut
           /usr/bin/shortcuts sign --mode anyone \
-            --input shortcuts/FreeAI-Weekly.xml \
+            --input out/unsigned.shortcut \
             --output out/FreeAI-Weekly.shortcut
           ls -l out/FreeAI-Weekly.shortcut
           xxd -l 4 out/FreeAI-Weekly.shortcut
