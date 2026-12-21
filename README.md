@@ -21,16 +21,19 @@
 ## 本地预览
 
 ```sh
-python3 -m http.server 8080
+GITHUB_OWNER=你的GitHub用户名 python3 scripts/build_site.py
+cd _site && python3 -m http.server 8080
 ```
 
-打开 `http://localhost:8080`。不要直接 `file://` 打开，否则浏览器可能阻止 `data.json`。
+打开 `http://localhost:8080`。构建脚本会把页面里的 `__GITHUB_OWNER__` 替换为仓库用户名；不要直接 `file://` 打开，否则浏览器可能阻止 `data.json`。
 
 ## GitHub Pages 部署
 
-1. 推送项目到 `XWF8188/free-ai-hub` 的 `main` 分支。
+1. 推送项目到目标仓库的 `main` 分支。
 2. 仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
-3. `.github/workflows/pages.yml` 会自动发布；在 Pages 设置页查看站点 URL。
+3. `.github/workflows/pages.yml` 使用 `github.repository_owner` 构建并发布；仓库改名或迁移账号无需改页面源码。
+
+页面中的 GitHub 链接使用 `__GITHUB_OWNER__` 占位符，构建时才注入实际用户名；静态页面运行时无法读取 shell 环境变量。
 
 ## 添加或修正站点
 
