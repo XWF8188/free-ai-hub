@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="整理可免费使用的 AI 模型与工具。标明免费范围、限制和官方来源，欢迎社区共同维护。">
+  <title>免费 AI 公益站 · FreeAI Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#top"><span class="brand-mark">✳</span><span>FreeAI <i>公益站</i></span></a><nav><a href="#directory">模型目录</a><a href="#about">关于本站</a><a class="github-link" href="https://github.com/XWF8188/free-ai-hub" target="_blank" rel="noopener">GitHub ↗</a></nav></header>
+  <main id="top">
+    <section class="hero"><div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> COMMUNITY-POWERED AI DIRECTORY</div><h1>让每个人都能<br><em>用上 AI。</em></h1><p>发现可免费体验的官方 AI、开发者免费额度、开源模型与社区公益项目。每条尽量回到服务商或项目的原始说明；免费范围会变，我们持续收集、注明边界并接受社区纠错。</p><div class="hero-actions"><a class="button primary" href="#directory">探索免费资源 <span>↓</span></a><a class="button secondary" href="https://github.com/XWF8188/free-ai-hub" target="_blank" rel="noopener">参与维护 ↗</a></div><div class="trust-note">✦ 不托管模型 · 不收集密钥 · 直达官方服务</div></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="spark s1">✦</div><div class="spark s2">✧</div><div class="core"><span>AI</span><small>FOR EVERYONE</small></div><div class="float-card card-a"><b>开源模型</b><small>自由运行 · 社区共建</small></div><div class="float-card card-b"><b>免费额度</b><small>先看限制 · 再去使用</small></div><div class="float-card card-c">∞ <span>知识共享</span></div></div></section>
+    <section class="stats" aria-label="目录统计"><div><strong id="total-count">—</strong><span>收录站点</span></div><div><strong id="official-count">—</strong><span>官方免费</span></div><div><strong id="community-count">—</strong><span>公益 / 中转</span></div><div class="stats-note">独立整理 · 源头链接<br>免费状态动态变化，请复核</div></section>
+    <section class="directory" id="directory"><div class="section-heading"><div><div class="eyebrow">THE DIRECTORY</div><h2>免费 AI 资源目录<span>✳</span></h2><p>按用途筛选；“免费额度”不等于无限免费，点开详情查看边界。</p></div><a class="contribute" href="https://github.com/XWF8188/free-ai-hub" target="_blank" rel="noopener">＋ 推荐资源</a></div>
+      <div class="controls"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜索站点、模型、域名…" autocomplete="off"></label><select id="sort" aria-label="排序"><option value="name">名称排序</option><option value="type">分类排序</option><option value="region">地区排序</option></select></div><nav class="filters" id="filters"><button class="filter active" data-category="all">全部</button><button class="filter" data-category="公益">公益社区</button><button class="filter" data-category="官方免费">官方免费</button><button class="filter" data-category="自建">开源 / 本地</button><button class="filter" data-category="fav">★ 收藏</button></nav><nav class="category-filters" id="categories"><button class="filter active" data-cat="all">全部用途</button><button class="filter" data-cat="对话">对话</button><button class="filter" data-cat="编程">编程</button><button class="filter" data-cat="API">API</button><button class="filter" data-cat="图像">图像</button><button class="filter" data-cat="音视频">音视频</button><button class="filter" data-cat="本地">本地模型</button><button class="filter" data-cat="多用途">多用途</button></nav><nav class="region-filters" id="regions"><button class="filter active" data-region="all">全部地区</button><button class="filter" data-region="国内">国内</button><button class="filter" data-region="国外">国外</button><button class="filter" data-region="社区">社区</button></nav><nav class="model-tags" id="model-tags"></nav>
+      <div class="notice"><span>⚠</span><div><b>请注意安全与时效</b> 公益 / 中转站由第三方运营，免费额度可能随时变化，也可能停服或降级。本站不背书、不托管、不验收其安全性；不要提交隐私、密钥或敏感业务数据，不要为“免费额度”充值。来源是公开清单汇总；请先看官方政策，模型可用性以服务页面为准。</div></div>
+      <div class="grid" id="resource-grid" aria-live="polite"></div><button class="load-more" id="load-more">加载更多</button><div class="empty hidden" id="empty">没有匹配的站点，请调整筛选条件。</div><p class="updated" id="updated"></p>
+    </section>
+    <section class="about" id="about"><div class="about-icon">✳</div><div><div class="eyebrow">OPEN · TRANSPARENT · COMMUNITY</div><h2>公益不是噱头，信息要经得起核对。</h2><p>本站是独立整理的静态索引，不复制单一导航站的目录，也不托管模型、账号、推理或 API。收录依据优先使用服务商官方价格、配额、产品或项目许可页面；社区公益项目会显著标注为社区运营，不代表安全审计或服务背书。免费状态容易变动，欢迎通过 GitHub Issue / Pull Request 提供新资源和修正，并附上第一手来源。</p></div><div class="principles"><span>✓ 来源可追溯</span><span>✓ 免费范围说清楚</span><span>✓ 不收集个人密钥</span></div></section>
+  </main>
+  <footer><a class="brand" href="#top"><span class="brand-mark">✳</span><span>FreeAI <i>公益站</i></span></a><span>由社区维护 · 保持开放，保持审慎。</span><a href="#top">回到顶部 ↑</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
