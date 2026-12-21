@@ -63,6 +63,19 @@ cd _site && python3 -m http.server 8080
 
 `type` 使用 `公益` 或 `中转`；`region` 使用 `国内` 或 `国外`。不要收录没有 API 的聊天页、官方平台、纯付费且无免费额度的服务，或与公益/中转无关的工具。提交前去掉邀请和跟踪参数，并确认 URL 可访问。
 
+## 版本与发布
+
+- `VERSION` 是版本号唯一来源，格式 `X.Y.Z`；页面页脚由构建脚本注入。
+- 每次收集到**新的有效站点**并更新 `data.json` 后，必须发布新版本：
+
+```sh
+python3 scripts/release.py patch --notes "新增 N 个有效 API 站点：..."
+```
+
+- 该脚本会：提升版本号、更新 `CHANGELOG.md`、构建校验、提交、打 `vX.Y.Z` tag、推送并创建 GitHub Release。
+- 只做 API 状态复查、没有新增有效站点时，不提升版本。
+- 功能或目录结构有较大变化时用 `minor`；首次发布可用 `--current` 给当前版本打 tag。
+
 ## 追新与失效处理
 
 `scripts/check_apis.py` 会并发请求每个 `apiBase + /models`：
