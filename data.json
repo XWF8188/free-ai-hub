@@ -1,6 +1,6 @@
 {
-  "total": 66,
-  "snapshotAt": "2026-12-21",
+  "total": 68,
+  "snapshotAt": "2026-12-22",
   "sourceName": "FreeAI Hub independent curation",
   "sourceDescription": "仅收录社区公益站、第三方中转站中提供 API 接口的条目；免费额度与可用性以站内公告为准，非官方服务。",
   "sites": [
@@ -1912,6 +1912,62 @@
       "apiNote": "接口可访问",
       "apiChecked": "2026-12-21",
       "checked": "2026-12-21",
+      "votes": {}
+    },
+    {
+      "id": "gongyi-wuxiankeneng",
+      "name": "无限可能 API",
+      "url": "https://api.wuxiankeneng.top/register",
+      "sourceLink": "https://github.com/panxunying/ai-coding-welfare/blob/main/data/sites.json",
+      "type": "中转",
+      "category": "API",
+      "region": "国内",
+      "models": [
+        "GPT",
+        "Gemini",
+        "Codex"
+      ],
+      "freeQuota": "注册送 0.5 站内刀 + 每日签到 0.5 站内刀，首日约 1 站内刀；文本组默认 0.12 倍率。",
+      "threshold": "需 QQ 邮箱注册；注册链接自带邀请码",
+      "description": "Sub2API 中转站，提供 GPT 与 Gemini 绘图模型，支持 OpenAI Responses 兼容接入。",
+      "apiBase": "https://api.wuxiankeneng.top/v1",
+      "apiStatus": 401,
+      "apiNote": "接口存在，需要 API Key",
+      "apiChecked": "2026-12-22",
+      "source": "公开清单整理",
+      "sources": [
+        {
+          "repo": "panxunying/ai-coding-welfare",
+          "url": "https://github.com/panxunying/ai-coding-welfare/blob/main/data/sites.json"
+        }
+      ],
+      "votes": {}
+    },
+    {
+      "id": "gongyi-nianhua",
+      "name": "年华 API",
+      "url": "https://us-3.nianhuaapi.com/sign-up",
+      "sourceLink": "https://github.com/Q-shuang-dot/ai-coding-welfare/blob/main/data/sites.json",
+      "type": "中转",
+      "category": "API",
+      "region": "国内",
+      "models": [
+        "多模型"
+      ],
+      "freeQuota": "签到领随机额度；公益分组 0.05 倍率，部分多模态模型 0 元一次。",
+      "threshold": "需注册；具体额度以站内为准",
+      "description": "New API 定制版中转站，公开倍率与分组，含公益分组和低价多模态模型。",
+      "apiBase": "https://us-3.nianhuaapi.com/v1",
+      "apiStatus": 401,
+      "apiNote": "接口存在，需要 API Key",
+      "apiChecked": "2026-12-22",
+      "source": "公开清单整理",
+      "sources": [
+        {
+          "repo": "Q-shuang-dot/ai-coding-welfare",
+          "url": "https://github.com/Q-shuang-dot/ai-coding-welfare/blob/main/data/sites.json"
+        }
+      ],
       "votes": {}
     }
   ],
