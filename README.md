@@ -79,6 +79,23 @@ python3 scripts/release.py patch --notes "新增 N 个有效 API 站点：..."
 - 只做 API 状态复查、没有新增有效站点时，不提升版本。
 - 功能或目录结构有较大变化时用 `minor`；首次发布可用 `--current` 给当前版本打 tag。
 
+## 多源发现
+
+每周任务会先运行发现脚本，再人工复核候选：
+
+```sh
+python3 scripts/discover.py --days 7 --max-repos 30 --max-candidates 80
+```
+
+它会扫描：
+
+- GitHub 最近 7 天有 push 的公开清单仓库，读取 README 与 `data/sites.json`
+- `sources/telegram_channels.txt` 中的 Telegram 公开频道（`t.me/s` 预览）
+- `sources/seed_urls.txt` 中的公开清单仓库
+- 候选首页与 `/v1/models` 可达性
+
+结果写入 `research/candidates.json`，只作为候选池，不会自动修改 `data.json`。
+
 ## 追新与失效处理
 
 `scripts/check_apis.py` 会并发请求每个 `apiBase + /models`：
