@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '_site'
-FILES = ['index.html', 'app.js', 'styles.css', 'data.json']
+FILES = ['index.html', 'app.js', 'styles.css', 'data.json', 'CNAME']
 
 owner = os.environ.get('GITHUB_OWNER', '').strip()
 if not owner:

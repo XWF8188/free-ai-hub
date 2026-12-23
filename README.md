@@ -1,6 +1,7 @@
 # FreeAI 公益站（公益 / 中转 API 导航）
 
 **线上站点：** [https://freeai.weibreeze.com/](https://freeai.weibreeze.com/)  
+**GitHub Pages 镜像：** [https://xwf8188.github.io/free-ai-hub/](https://xwf8188.github.io/free-ai-hub/)  
 **最新版本：** [GitHub Releases](https://github.com/XWF8188/free-ai-hub/releases/latest)
 
 独立整理**提供 API 接口**的社区公益站与第三方中转站，覆盖国内与海外，静态部署到 GitHub Pages。参考站只用于观察信息架构，目录不是从其导出；各条来自多份公开清单交叉整理，并对首页与 API 端点做了可达性探测。

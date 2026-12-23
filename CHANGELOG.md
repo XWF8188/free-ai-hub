@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.2.1] - 2026-12-23
+
+## FreeAI Hub v1.2.1
+
+### 数据快照
+- 第三方 API 站点：68
+- 公益站：36 · 中转站：32
+- 国内：65 · 国外：3
+- API 探测：公开可读 8 · 需 Key 60
+
+### 本次变更
+
+绑定自定义域名 https://freeai.weibreeze.com/；加入 CNAME 文件、canonical 与 og:url，保留 GitHub Pages 镜像。
+
+> 公益站和中转站均由第三方运营，API 可连通不代表模型质量、数据安全或持续可用。
+
 ## [1.2.0] - 2026-12-23
 
 ## FreeAI Hub v1.2.0
