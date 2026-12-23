@@ -5,3 +5,55 @@
 .category-filters,.region-filters,.model-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.model-tag{border:1px solid #e9ebf2;background:#fff;border-radius:7px;padding:7px 10px;color:#73788a;font:inherit;font-size:10px;cursor:pointer}.model-tag.active{border-color:#7657ef;color:#634de3;background:#f1eeff}.source-line{font-size:10px;color:#7c68db;margin:0 0 8px}.resource .quota{margin:4px 0;color:#586071}.resource .quota b,.resource .threshold b{color:#34394a}.resource .threshold{margin:5px 0}.icon.official{background:#e6faf1;color:#248663}.icon.limited{background:#fff1e5;color:#cb7b35}.icon.open{background:#eeefff;color:#5d62a0}.badge.official{background:#e9f8f1;color:#457b67}.badge.limited{background:#fff5dd;color:#946c26}.badge.open{background:#eeefff;color:#5d62a0}.fav{border:0;background:transparent;color:#aaa;font-size:17px;cursor:pointer;padding:2px}.fav.saved{color:#e5a900}.links{align-items:center;gap:8px}.links .evidence{color:#787e90!important}.load-more{display:block;margin:22px auto 0;border:1px solid #e4e2ee;background:#fff;border-radius:9px;padding:11px 18px;color:#5f55a0;font:inherit;font-size:11px;cursor:pointer}.load-more.hidden{display:none!important}
 
 .api-line{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px!important;padding:7px 8px;background:#f7f6ff;border:1px solid #ece8ff;border-radius:7px;font-size:9px!important}.api-line b{color:#5140a8}.api-line code{font-family:'DM Sans',monospace;color:#5b4cc4;background:transparent;word-break:break-all;font-size:9px}.api-status{margin-left:auto;white-space:nowrap;border-radius:10px;padding:3px 6px;font-size:8px;font-weight:700}.api-status.ok{background:#e6faf1;color:#248663}.api-status.key{background:#fff3dc;color:#9a6b22}.api-status.warn{background:#f1f2f6;color:#777d8e}
+
+.theme-switch{display:flex;align-items:center;gap:6px;font-size:10px;color:#9296a4}.theme-switch select{height:30px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:10px;padding:0 7px;cursor:pointer}
+html[data-theme="dark"] body{background:#0f1220;color:#e8eaf2}
+html[data-theme="dark"] .topbar{background:#0f1220f2;border-bottom-color:#252a3d}
+html[data-theme="dark"] .brand,html[data-theme="dark"] .hero h1,html[data-theme="dark"] .stats strong,html[data-theme="dark"] .resource h3,html[data-theme="dark"] .about h2{color:#eef0f8}
+html[data-theme="dark"] .brand i,html[data-theme="dark"] .eyebrow,html[data-theme="dark"] .hero-copy>p,html[data-theme="dark"] .trust-note,html[data-theme="dark"] .section-heading p,html[data-theme="dark"] .stats span,html[data-theme="dark"] .stats-note,html[data-theme="dark"] .updated,html[data-theme="dark"] .updated-at,html[data-theme="dark"] .empty{color:#9aa0b5}
+html[data-theme="dark"] .topbar nav a{color:#b9bece}
+html[data-theme="dark"] .topbar nav .github-link{color:#eef0f8;border-color:#30364b}
+html[data-theme="dark"] .hero h1 em,html[data-theme="dark"] .section-heading h2 span{color:#a99bff}
+html[data-theme="dark"] .primary{background:#7657ef;color:#fff}
+html[data-theme="dark"] .secondary{background:#171b2b;color:#d6d9e5;border-color:#2c3246}
+html[data-theme="dark"] .float-card{background:#171b2b;border-color:#2c3246;color:#e8eaf2}
+html[data-theme="dark"] .float-card small,html[data-theme="dark"] .card-c span{color:#9aa0b5}
+html[data-theme="dark"] .orbit{border-color:#2a3044}
+html[data-theme="dark"] .stats{background:#151a2a;border-color:#252a3d}
+html[data-theme="dark"] .stats>div:not(.stats-note){border-right-color:#252a3d}
+html[data-theme="dark"] .search{background:#171b2b;border-color:#2c3246;color:#9aa0b5}
+html[data-theme="dark"] .search input{color:#e8eaf2}
+html[data-theme="dark"] .search input::placeholder{color:#737a8f}
+html[data-theme="dark"] #sort{background:#171b2b;border-color:#2c3246;color:#d6d9e5}
+html[data-theme="dark"] .filter{color:#a8adbd}
+html[data-theme="dark"] .filter.active{background:#e8eaf2;color:#0f1220}
+html[data-theme="dark"] .notice{background:#2a2418;border-color:#4a3d20;color:#e6d3a5}
+html[data-theme="dark"] .notice b{color:#f0dca9}
+html[data-theme="dark"] .resource{background:#171b2b;border-color:#252a3d}
+html[data-theme="dark"] .resource:hover{border-color:#4a3f7a;box-shadow:0 12px 24px #0006}
+html[data-theme="dark"] .resource p{color:#a8adbd}
+html[data-theme="dark"] .resource .quota{color:#b8bdcc}
+html[data-theme="dark"] .resource .quota b,html[data-theme="dark"] .resource .threshold b{color:#e8eaf2}
+html[data-theme="dark"] .tag{background:#20263a;color:#aab0c2}
+html[data-theme="dark"] .card-bottom{border-top-color:#252a3d}
+html[data-theme="dark"] .links .evidence{color:#9aa0b5!important}
+html[data-theme="dark"] .load-more{background:#171b2b;border-color:#2c3246;color:#b8adff}
+html[data-theme="dark"] .model-tag{background:#171b2b;border-color:#2c3246;color:#a8adbd}
+html[data-theme="dark"] .model-tag.active{background:#2a2350;border-color:#7657ef;color:#d8d2ff}
+html[data-theme="dark"] .api-line{background:#1d1a33;border-color:#332c5c}
+html[data-theme="dark"] .api-line b,html[data-theme="dark"] .api-line code{color:#c2b8ff}
+html[data-theme="dark"] .api-status.ok{background:#123b2e;color:#8fe0be}
+html[data-theme="dark"] .api-status.key{background:#3a2c12;color:#f0cc86}
+html[data-theme="dark"] .api-status.warn{background:#242a3c;color:#aab0c2}
+html[data-theme="dark"] .icon.official,html[data-theme="dark"] .badge.official{background:#123b2e;color:#8fe0be}
+html[data-theme="dark"] .icon.limited,html[data-theme="dark"] .badge.limited{background:#3a2c12;color:#f0cc86}
+html[data-theme="dark"] .icon.open,html[data-theme="dark"] .badge.open{background:#242a3c;color:#b8c4ff}
+html[data-theme="dark"] .fav{color:#737a8f}
+html[data-theme="dark"] .fav.saved{color:#f0c94a}
+html[data-theme="dark"] .contribute{background:#1d1a33;border-color:#332c5c;color:#c2b8ff}
+html[data-theme="dark"] .about{background:#151a2a;border:1px solid #252a3d}
+html[data-theme="dark"] .about p{color:#b8bdcc}
+html[data-theme="dark"] .principles{color:#d6d9e5}
+html[data-theme="dark"] footer{border-top-color:#252a3d}
+html[data-theme="dark"] footer>span,html[data-theme="dark"] footer>a:last-child,html[data-theme="dark"] .theme-switch{color:#9298ab}
+html[data-theme="dark"] .theme-switch select{background:#171b2b;border-color:#2c3246;color:#e8eaf2}

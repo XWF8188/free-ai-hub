@@ -41,3 +41,20 @@ sort.addEventListener('change',render);
 more.addEventListener('click',()=>{page++;render()});
 grid.addEventListener('click',e=>{const b=e.target.closest('[data-fav]');if(!b)return;const id=b.dataset.fav;favs.has(id)?favs.delete(id):favs.add(id);localStorage.setItem(STORE,JSON.stringify([...favs]));render()});
 fetch('data.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(d=>{data=d.sites||[];window.snapshotAt=d.snapshotAt;createTags();render()}).catch(e=>{grid.innerHTML='<p class="empty">目录数据加载失败，请刷新页面。</p>';console.error(e)});
+
+const themeSelect=document.querySelector('#theme-select');
+const themeMeta=document.querySelector('meta[name="theme-color"]');
+const THEME_KEY='freeai-theme';
+const darkQuery=window.matchMedia('(prefers-color-scheme: dark)');
+function applyTheme(mode){
+  const dark=mode==='dark'||(mode==='system'&&darkQuery.matches);
+  document.documentElement.dataset.theme=dark?'dark':'light';
+  if(themeMeta)themeMeta.setAttribute('content',dark?'#0f1220':'#f7f8fc');
+}
+if(themeSelect){
+  const saved=localStorage.getItem(THEME_KEY)||'system';
+  themeSelect.value=['system','light','dark'].includes(saved)?saved:'system';
+  applyTheme(themeSelect.value);
+  themeSelect.addEventListener('change',()=>{localStorage.setItem(THEME_KEY,themeSelect.value);applyTheme(themeSelect.value)});
+  darkQuery.addEventListener('change',()=>{if(themeSelect.value==='system')applyTheme('system')});
+}

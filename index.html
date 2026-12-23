@@ -10,6 +10,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    (function(){try{var m=localStorage.getItem("freeai-theme")||"system";var d=m==="dark"||(m==="system"&&window.matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.theme=d?"dark":"light";}catch(e){}})();
+  </script>
 </head>
 <body>
   <header class="topbar"><a class="brand" href="#top"><span class="brand-mark">✳</span><span>FreeAI <i>公益站</i></span></a><nav><a href="#directory">API 目录</a><a href="#about">关于本站</a><a class="github-link" href="https://github.com/__GITHUB_OWNER__/free-ai-hub" target="_blank" rel="noopener">GitHub ↗</a></nav></header>
@@ -23,7 +26,7 @@
     </section>
     <section class="about" id="about"><div class="about-icon">✳</div><div><div class="eyebrow">OPEN · TRANSPARENT · COMMUNITY</div><h2>公益不是噱头，信息要经得起核对。</h2><p>本站只收录社区公益站和第三方中转站中可提供 API 接口的条目，不收录官方平台、闭源 SaaS 或与 API 无关的工具。数据来自多份公开清单的交叉整理，并对首页与 `/v1/models` 做了可达性探测；这不等于对站点安全、模型质量或免费额度作出保证。免费状态变化很快，欢迎通过 Issue / PR 补充新站或标记失效。</p></div><div class="principles"><span>✓ 来源可追溯</span><span>✓ 免费范围说清楚</span><span>✓ 不收集个人密钥</span></div></section>
   </main>
-  <footer><a class="brand" href="#top"><span class="brand-mark">✳</span><span>FreeAI <i>公益站</i></span></a><span>由社区维护 · 保持开放，保持审慎 · v__VERSION__</span><a href="#top">回到顶部 ↑</a></footer>
+  <footer><a class="brand" href="#top"><span class="brand-mark">✳</span><span>FreeAI <i>公益站</i></span></a><span>由社区维护 · 保持开放，保持审慎 · v__VERSION__</span><div class="theme-switch"><span>主题</span><select id="theme-select" aria-label="主题显示"><option value="system">跟随系统</option><option value="light">日间</option><option value="dark">夜间</option></select></div><a href="#top">回到顶部 ↑</a></footer>
   <script src="app.js"></script>
 </body>
 </html>
