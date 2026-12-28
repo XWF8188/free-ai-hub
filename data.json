@@ -1,6 +1,6 @@
 {
   "total": 68,
-  "snapshotAt": "2026-12-22",
+  "snapshotAt": "2026-12-28",
   "sourceName": "FreeAI Hub independent curation",
   "sourceDescription": "仅收录社区公益站、第三方中转站中提供 API 接口的条目；免费额度与可用性以站内公告为准，非官方服务。",
   "sites": [
@@ -23,7 +23,7 @@
       "votes": {},
       "apiBase": "https://aihorde.net/api/v2",
       "apiStatus": 200,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口可访问"
     },
     {
@@ -63,9 +63,9 @@
       "checked": "2026-12-21",
       "votes": {},
       "apiBase": "https://agentrouter.org/v1",
-      "apiStatus": 401,
-      "apiChecked": "2026-12-21",
-      "apiNote": "接口存在，需要 API Key"
+      "apiStatus": 200,
+      "apiChecked": "2026-12-28",
+      "apiNote": "接口可访问"
     },
     {
       "id": "gongyi-anyrouter-top",
@@ -94,7 +94,7 @@
       "votes": {},
       "apiBase": "https://anyrouter.top/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -135,7 +135,7 @@
       "votes": {},
       "apiBase": "https://docode.cc/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -169,8 +169,8 @@
       "checked": "2026-12-21",
       "votes": {},
       "apiBase": "https://new.sharedchat.cc/v1",
-      "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiStatus": 403,
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -205,7 +205,7 @@
       "votes": {},
       "apiBase": "https://api.chatanywhere.tech/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -235,7 +235,7 @@
       "votes": {},
       "apiBase": "https://api.12zx.net/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -264,7 +264,7 @@
       "votes": {},
       "apiBase": "https://ai.chatflowsai.com/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -292,8 +292,8 @@
       "checked": "2026-12-21",
       "votes": {},
       "apiBase": "https://sub.omniai.cc/v1",
-      "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiStatus": 403,
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -322,9 +322,9 @@
       "checked": "2026-12-21",
       "votes": {},
       "apiBase": "https://jarvisai.to/v1",
-      "apiStatus": 401,
-      "apiChecked": "2026-12-21",
-      "apiNote": "接口存在，需要 API Key"
+      "apiStatus": 503,
+      "apiChecked": "2026-12-28",
+      "apiNote": "HTTP 503"
     },
     {
       "id": "gongyi-keyruo-com",
@@ -354,7 +354,7 @@
       "votes": {},
       "apiBase": "https://keyruo.com/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -383,9 +383,9 @@
       "checked": "2026-12-21",
       "votes": {},
       "apiBase": "https://openminds.one/v1",
-      "apiStatus": 401,
-      "apiChecked": "2026-12-21",
-      "apiNote": "接口存在，需要 API Key"
+      "apiStatus": 503,
+      "apiChecked": "2026-12-28",
+      "apiNote": "HTTP 503"
     },
     {
       "id": "gongyi-vsllm-com",
@@ -420,7 +420,7 @@
       "votes": {},
       "apiBase": "https://vsllm.com/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -450,7 +450,7 @@
       "votes": {},
       "apiBase": "https://free.supxh.xin/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -491,7 +491,7 @@
       "votes": {},
       "apiBase": "https://matrix.mzsjai.com/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -526,7 +526,7 @@
       "votes": {},
       "apiBase": "https://aaawinn.xyz/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -555,7 +555,7 @@
       "votes": {},
       "apiBase": "https://new.xinjianya.top/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -586,7 +586,7 @@
       "votes": {},
       "apiBase": "https://ai.baipiao.co/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -615,7 +615,7 @@
       "votes": {},
       "apiBase": "https://myapi.creitingameplays.com/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -645,7 +645,7 @@
       "votes": {},
       "apiBase": "https://api.futureppo.top/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -675,7 +675,7 @@
       "votes": {},
       "apiBase": "https://x666.me/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -704,7 +704,7 @@
       "votes": {},
       "apiBase": "https://api.juziai.cc/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -733,7 +733,7 @@
       "votes": {},
       "apiBase": "https://api456.me/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -762,7 +762,7 @@
       "votes": {},
       "apiBase": "https://freeapi.dgbmc.top/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -794,8 +794,8 @@
       "votes": {},
       "apiBase": "https://api.88888.qzz.io/v1",
       "apiStatus": 200,
-      "apiChecked": "2026-12-21",
-      "apiNote": "接口可访问；API 域名会跳转到上游"
+      "apiChecked": "2026-12-28",
+      "apiNote": "接口可访问"
     },
     {
       "id": "gongyi-sharellm-net",
@@ -823,7 +823,7 @@
       "votes": {},
       "apiBase": "https://sharellm.net/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -852,7 +852,7 @@
       "votes": {},
       "apiBase": "https://ultrarouter.org/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -881,7 +881,7 @@
       "votes": {},
       "apiBase": "https://v-api.de5.net/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -912,7 +912,7 @@
       "votes": {},
       "apiBase": "https://api.aisz.mom/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -941,7 +941,7 @@
       "votes": {},
       "apiBase": "https://ai.huaibao.top/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -971,7 +971,7 @@
       "votes": {},
       "apiBase": "https://ai.chuyel.top/v1",
       "apiStatus": 200,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口可访问"
     },
     {
@@ -1001,7 +1001,7 @@
       "votes": {},
       "apiBase": "https://ai.furry.vg/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1029,9 +1029,9 @@
       "checked": "2026-12-21",
       "votes": {},
       "apiBase": "https://free-llm.cups.moe/v1",
-      "apiStatus": 401,
-      "apiChecked": "2026-12-21",
-      "apiNote": "接口存在，需要 API Key"
+      "apiStatus": 200,
+      "apiChecked": "2026-12-28",
+      "apiNote": "接口可访问"
     },
     {
       "id": "gongyi-free-v36-cm",
@@ -1059,7 +1059,7 @@
       "votes": {},
       "apiBase": "https://free.v36.cm/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1089,7 +1089,7 @@
       "votes": {},
       "apiBase": "https://go.penguin.ooo/v1",
       "apiStatus": 200,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口可访问"
     },
     {
@@ -1120,7 +1120,7 @@
       "votes": {},
       "apiBase": "https://kiosapi.com/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1143,7 +1143,7 @@
       "votes": {},
       "apiBase": "https://www.primerelay.online/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1179,7 +1179,7 @@
       "votes": {},
       "apiBase": "https://api.cheapcodex.online/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1209,7 +1209,7 @@
       "votes": {},
       "apiBase": "https://api.hlool.top/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1238,7 +1238,7 @@
       "votes": {},
       "apiBase": "https://api520.pro/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1273,7 +1273,7 @@
       "votes": {},
       "apiBase": "https://moyuu.cc/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1302,7 +1302,7 @@
       "votes": {},
       "apiBase": "https://beizhi.dedyn.io/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1333,7 +1333,7 @@
       "votes": {},
       "apiBase": "https://bmapi.020212.xyz/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1363,7 +1363,7 @@
       "votes": {},
       "apiBase": "https://ai.qaq.al/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1393,7 +1393,7 @@
       "votes": {},
       "apiBase": "https://nofx.one/v1",
       "apiStatus": 200,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口可访问"
     },
     {
@@ -1423,7 +1423,7 @@
       "votes": {},
       "apiBase": "https://tokeness.ai/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1452,7 +1452,7 @@
       "votes": {},
       "apiBase": "https://impact-relay.com/v1",
       "apiStatus": 200,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口可访问"
     },
     {
@@ -1481,7 +1481,7 @@
       "votes": {},
       "apiBase": "https://aiyiwei.vip/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1503,9 +1503,9 @@
       "checked": "2026-12-21",
       "votes": {},
       "apiBase": "https://kktoken.cc/v1",
-      "apiStatus": 401,
-      "apiChecked": "2026-12-21",
-      "apiNote": "接口存在，需要 API Key"
+      "apiStatus": 525,
+      "apiChecked": "2026-12-28",
+      "apiNote": "HTTP 525"
     },
     {
       "id": "gongyi-flushapi-fun",
@@ -1528,7 +1528,7 @@
       "votes": {},
       "apiBase": "https://flushapi.fun/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1550,7 +1550,7 @@
       "votes": {},
       "apiBase": "https://mcgrox.top/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1572,7 +1572,7 @@
       "votes": {},
       "apiBase": "https://vip.j3gb.com/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1594,7 +1594,7 @@
       "votes": {},
       "apiBase": "https://jianzhile.vip/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1619,7 +1619,7 @@
       "votes": {},
       "apiBase": "https://api.yisama.asia/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1643,7 +1643,7 @@
       "votes": {},
       "apiBase": "https://wjapi.vip/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1666,7 +1666,7 @@
       "votes": {},
       "apiBase": "https://go.toter.me/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1692,7 +1692,7 @@
       "votes": {},
       "apiBase": "https://aitokey.top/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1717,7 +1717,7 @@
       "votes": {},
       "apiBase": "https://kuafushe.cc/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1742,7 +1742,7 @@
       "votes": {},
       "apiBase": "https://vsllm.cc/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1766,7 +1766,7 @@
       "votes": {},
       "apiBase": "https://beeaicloud.com/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1791,7 +1791,7 @@
       "votes": {},
       "apiBase": "https://teamorouter.com/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1814,7 +1814,7 @@
       "votes": {},
       "apiBase": "https://redapi.vip/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1837,7 +1837,7 @@
       "votes": {},
       "apiBase": "https://totoapi.cc/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1859,7 +1859,7 @@
       "votes": {},
       "apiBase": "https://www.litehub.cc/v1",
       "apiStatus": 401,
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "apiNote": "接口存在，需要 API Key"
     },
     {
@@ -1885,7 +1885,7 @@
       "apiBase": "https://openrouter.ai/api/v1",
       "apiStatus": 200,
       "apiNote": "接口可访问",
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "checked": "2026-12-21",
       "votes": {}
     },
@@ -1910,7 +1910,7 @@
       "apiBase": "https://api.kilo.ai/api/gateway",
       "apiStatus": 200,
       "apiNote": "接口可访问",
-      "apiChecked": "2026-12-21",
+      "apiChecked": "2026-12-28",
       "checked": "2026-12-21",
       "votes": {}
     },
@@ -1933,7 +1933,7 @@
       "apiBase": "https://api.wuxiankeneng.top/v1",
       "apiStatus": 401,
       "apiNote": "接口存在，需要 API Key",
-      "apiChecked": "2026-12-22",
+      "apiChecked": "2026-12-28",
       "source": "公开清单整理",
       "sources": [
         {
@@ -1960,7 +1960,7 @@
       "apiBase": "https://us-3.nianhuaapi.com/v1",
       "apiStatus": 401,
       "apiNote": "接口存在，需要 API Key",
-      "apiChecked": "2026-12-22",
+      "apiChecked": "2026-12-28",
       "source": "公开清单整理",
       "sources": [
         {
