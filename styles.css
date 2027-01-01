@@ -57,3 +57,4 @@ html[data-theme="dark"] .principles{color:#d6d9e5}
 html[data-theme="dark"] footer{border-top-color:#252a3d}
 html[data-theme="dark"] footer>span,html[data-theme="dark"] footer>a:last-child,html[data-theme="dark"] .theme-switch{color:#9298ab}
 html[data-theme="dark"] .theme-switch select{background:#171b2b;border-color:#2c3246;color:#e8eaf2}
+.speak{border:0;background:transparent;color:#7657ef;font-size:15px;cursor:pointer;padding:2px;line-height:1}.speak[aria-pressed="true"]{color:#d97706}.no-tts .speak{display:none!important}html[data-theme="dark"] .speak{color:#c2b8ff}html[data-theme="dark"] .speak[aria-pressed="true"]{color:#f0c94a}

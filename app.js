@@ -2,6 +2,8 @@ const grid=document.querySelector('#resource-grid'),search=document.querySelecto
 let data=[],type='all',region='all',model='all',page=1;
 const PAGE=30,STORE='freeai-favorites-v1';
 let favs=new Set(JSON.parse(localStorage.getItem(STORE)||'[]'));
+let speakingId=null;
+const synth='speechSynthesis' in window?window.speechSynthesis:null;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const low=s=>String(s||'').toLowerCase();
 const typeLabel=t=>t==='公益'?'社区公益':t==='中转'?'中转站':t;
@@ -15,7 +17,7 @@ function filtered(){
 function card(x){
   const cls=x.type==='公益'?'official':'limited';
   const status=x.apiStatus===200?'ok':x.apiStatus===401||x.apiStatus===403?'key':'warn';
-  return `<article class="resource"><div class="card-top"><span class="icon ${cls}">${x.type==='公益'?'✳':'⚑'}</span><span class="badge ${cls}">${esc(typeLabel(x.type))}</span></div><h3>${esc(x.name)}</h3><div class="source-line">${esc(x.region)} · API 中转</div><p class="quota"><b>免费说明：</b>${esc(x.freeQuota||'额度未确认；以站内公告为准。')}</p>${x.threshold?`<p class="threshold"><b>门槛：</b>${esc(x.threshold)}</p>`:''}<p>${esc(x.description||'')}</p><p class="api-line"><b>API：</b><code>${esc(x.apiBase||'未标注')}</code><span class="api-status ${status}">${esc(apiLabel(x.apiStatus))}</span></p><div class="meta">${x.models.slice(0,6).map(m=>`<span class="tag">${esc(m)}</span>`).join('')}${x.models.length>6?`<span class="tag">+${x.models.length-6}</span>`:''}</div><div class="card-bottom"><span class="updated-at">探测：${esc(x.apiChecked||x.checked||'—')}</span><span class="links"><button class="fav ${favs.has(x.id)?'saved':''}" data-fav="${esc(x.id)}" aria-label="收藏">${favs.has(x.id)?'★':'☆'}</button><a class="visit evidence" href="${esc(x.sourceLink||x.url)}" target="_blank" rel="noopener noreferrer">来源 ↗</a><a class="visit" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">访问 ↗</a></span></div></article>`;
+  return `<article class="resource"><div class="card-top"><span class="icon ${cls}">${x.type==='公益'?'✳':'⚑'}</span><span class="badge ${cls}">${esc(typeLabel(x.type))}</span></div><h3>${esc(x.name)}</h3><div class="source-line">${esc(x.region)} · API 中转</div><p class="quota"><b>免费说明：</b>${esc(x.freeQuota||'额度未确认；以站内公告为准。')}</p>${x.threshold?`<p class="threshold"><b>门槛：</b>${esc(x.threshold)}</p>`:''}<p>${esc(x.description||'')}</p><p class="api-line"><b>API：</b><code>${esc(x.apiBase||'未标注')}</code><span class="api-status ${status}">${esc(apiLabel(x.apiStatus))}</span></p><div class="meta">${x.models.slice(0,6).map(m=>`<span class="tag">${esc(m)}</span>`).join('')}${x.models.length>6?`<span class="tag">+${x.models.length-6}</span>`:''}</div><div class="card-bottom"><span class="updated-at">探测：${esc(x.apiChecked||x.checked||'—')}</span><span class="links"><button class="speak" data-speak="${esc(x.id)}" aria-label="朗读${esc(x.name)}" aria-pressed="${speakingId===x.id}" title="语音朗读">${speakingId===x.id?'⏹':'🔊'}</button><button class="fav ${favs.has(x.id)?'saved':''}" data-fav="${esc(x.id)}" aria-label="收藏">${favs.has(x.id)?'★':'☆'}</button><a class="visit evidence" href="${esc(x.sourceLink||x.url)}" target="_blank" rel="noopener noreferrer">来源 ↗</a><a class="visit" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">访问 ↗</a></span></div></article>`;
 }
 function render(){
   const a=filtered(),shown=a.slice(0,page*PAGE);
@@ -58,3 +60,27 @@ if(themeSelect){
   themeSelect.addEventListener('change',()=>{localStorage.setItem(THEME_KEY,themeSelect.value);applyTheme(themeSelect.value)});
   darkQuery.addEventListener('change',()=>{if(themeSelect.value==='system')applyTheme('system')});
 }
+
+function speakCard(id){
+  const item=data.find(x=>x.id===id);
+  if(!item||!synth)return;
+  if(speakingId===id){synth.cancel();speakingId=null;updateSpeakButtons();return;}
+  synth.cancel();
+  const u=new SpeechSynthesisUtterance(`${item.name}。${item.freeQuota||''} ${item.description||''}`);
+  u.lang='zh-CN';u.rate=1.05;u.pitch=1;
+  const voices=synth.getVoices();
+  const v=voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith('zh'))||voices.find(v=>v.default);
+  if(v)u.voice=v;
+  speakingId=id;
+  u.onend=u.onerror=()=>{if(speakingId===id){speakingId=null;updateSpeakButtons();}};
+  synth.speak(u);updateSpeakButtons();
+}
+function updateSpeakButtons(){
+  document.querySelectorAll('[data-speak]').forEach(b=>{
+    const on=b.dataset.speak===speakingId;
+    b.textContent=on?'⏹':'🔊';
+    b.setAttribute('aria-pressed',String(on));
+  });
+}
+if(!synth)document.documentElement.classList.add('no-tts');
+grid.addEventListener('click',e=>{const b=e.target.closest('[data-speak]');if(b)speakCard(b.dataset.speak)});
